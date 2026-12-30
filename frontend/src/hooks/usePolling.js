@@ -9,9 +9,18 @@ import { useEffect, useRef } from 'react';
 export default function usePolling(callback, intervalMs) {
   const savedCallback = useRef(callback);
 
-  // Always call the latest callback without restarting the timer.
+  const firstRender = useRef(true);
+
+  // Always call the latest callback without restarting the timer. When the
+  // callback itself changes (for example a filter it depends on changed),
+  // run it once straight away instead of waiting for the next tick.
   useEffect(() => {
     savedCallback.current = callback;
+    if (firstRender.current) {
+      firstRender.current = false;
+    } else {
+      callback();
+    }
   }, [callback]);
 
   useEffect(() => {

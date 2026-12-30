@@ -249,3 +249,41 @@ a { color: var(--primary); font-weight: 600; }
 @keyframes toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (min-width: 600px) { .toast-stack { left: auto; right: 1.5rem; bottom: 1.5rem; width: 380px; } }
 @media (prefers-reduced-motion: reduce) { .toast { animation: none; } .btn { transition: none; } }
+
+/* ---------- admin ---------- */
+
+.small { font-size: 0.85rem; }
+.btn-sm { min-height: 36px; padding: 0 0.75rem; font-size: 0.9rem; border-radius: 8px; }
+.btn-success { background: var(--success); color: #fff; }
+.btn-success:hover:not(:disabled) { background: #166534; }
+
+.stat-grid { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 720px) { .stat-grid { grid-template-columns: repeat(4, 1fr); } }
+.stat-card {
+  background: var(--surface); border: 1px solid var(--border); border-left: 4px solid #c5cadb;
+  border-radius: 12px; padding: 0.85rem 1rem; display: flex; flex-direction: column; gap: 0.15rem;
+}
+.stat-label { font-size: 0.82rem; color: var(--muted); }
+.stat-value { font-size: 1.6rem; font-weight: 800; line-height: 1.2; }
+.stat-warning { border-left-color: #f0a92e; }
+.stat-success { border-left-color: #22a355; }
+.stat-primary { border-left-color: var(--primary); }
+.stat-danger { border-left-color: #dc4c4c; }
+
+.queue-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.1rem; display: flex; flex-direction: column; gap: 0.75rem; box-shadow: var(--shadow);
+}
+.queue-card-inactive { opacity: 0.8; }
+.queue-card .badge { align-self: flex-start; }
+
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.85rem; }
+.section-head h2 { margin-bottom: 0; }
+.filters { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.filters label { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+.filters select {
+  min-height: 40px; padding: 0 0.6rem; border: 1px solid #cdd2e3; border-radius: 10px;
+  background: var(--surface); color: var(--text); font: inherit; max-width: 100%;
+}
+.row-actions { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.row-called td { background: #f1fbf4; }

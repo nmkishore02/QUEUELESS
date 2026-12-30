@@ -4,9 +4,9 @@ Smart Queue Management System: customers take a queue token for a service and
 track their position; admins call, complete and cancel tokens and watch queue
 statistics.
 
-> Status: the backend (sections 3 to 6) is implemented and tested. The customer side
-> of the frontend (section 7) is implemented; the admin screens and the test
-> deliverables in section 8 are still plans. Progress is
+> Status: the backend (sections 3 to 6) is implemented and tested. The frontend
+> (section 7) is implemented for customers and admins; service management has
+> an API but no screen. The test deliverables in section 8 are still plans. Progress is
 > tracked in [ROADMAP.md](ROADMAP.md).
 
 ## 1. System overview
