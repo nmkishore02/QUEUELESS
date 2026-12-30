@@ -6,3 +6,7 @@ DB_PASSWORD=CHANGE_ME
 # First admin account, created at startup if no admin exists yet.
 ADMIN_EMAIL=admin@queueless.local
 ADMIN_PASSWORD=CHANGE_ME
+
+# Signing key for login tokens: Base64 of at least 32 random bytes.
+# Generate one with:  openssl rand -base64 48
+JWT_SECRET=CHANGE_ME

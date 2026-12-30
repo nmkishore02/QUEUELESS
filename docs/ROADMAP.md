@@ -10,7 +10,7 @@ Architecture reference: [ARCHITECTURE.md](ARCHITECTURE.md).
 |---|---|---|
 | 0 | Project setup | Done 2026-12-30 – started on port 8090, connected to MySQL, `/api/health` returned 200 |
 | 1 | Database and domain model | Done 2026-12-30 – Flyway created 5 tables on an empty schema, seed rows verified in MySQL, 14 of 14 tests pass |
-| 2 | Authentication | Not started |
+| 2 | Authentication | Done 2026-12-30 – 39 of 39 tests pass; live HTTP check on port 8090 returned 201, 409, 400, 401, 200, 403 as specified |
 | 3 | Customer queue API | Not started |
 | 4 | Admin queue API | Not started |
 | 5 | Frontend – auth and customer dashboard | Not started |
