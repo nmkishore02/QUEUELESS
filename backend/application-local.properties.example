@@ -1,0 +1,8 @@
+# Copy this file to application-local.properties (same folder) and fill in.
+# application-local.properties is git-ignored.
+DB_USERNAME=queueless_app
+DB_PASSWORD=CHANGE_ME
+
+# First admin account, created at startup if no admin exists yet.
+ADMIN_EMAIL=admin@queueless.local
+ADMIN_PASSWORD=CHANGE_ME

@@ -1,0 +1,21 @@
+# Local secrets - never commit
+application-local.properties
+*.local.sql
+.env
+
+# Build output
+target/
+node_modules/
+dist/
+
+# Test output
+test-output/
+automation-tests/reports/
+postman/reports/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
