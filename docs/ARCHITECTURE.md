@@ -4,7 +4,8 @@ Smart Queue Management System: customers take a queue token for a service and
 track their position; admins call, complete and cancel tokens and watch queue
 statistics.
 
-> Status: **design only**. Nothing described here is implemented yet. Progress is
+> Status: the backend (sections 3 to 6) is implemented and tested. The frontend
+> and the test deliverables in sections 7 and 8 are still plans. Progress is
 > tracked in [ROADMAP.md](ROADMAP.md).
 
 ## 1. System overview
@@ -277,9 +278,12 @@ write history. If the queue is empty the API returns 404 with a clear message.
 | PATCH | `/api/tokens/{id}/cancel` | CUSTOMER (owner) | Cancel own token |
 | GET | `/api/admin/tokens` | ADMIN | Active tokens, filter by service / status |
 | POST | `/api/admin/services/{id}/call-next` | ADMIN | Call next customer |
-| PATCH | `/api/admin/tokens/{id}/status` | ADMIN | Complete / cancel / no-show |
-| GET | `/api/admin/stats` | ADMIN | Counts per status, average wait, per service |
-| POST / PUT | `/api/admin/services` | ADMIN | Create / edit services |
+| PATCH | `/api/admin/tokens/{id}/status` | ADMIN | Complete / cancel / no-show (calling is only via call-next) |
+| GET | `/api/admin/tokens/{id}/history` | ADMIN | Every status change of a token, with who made it |
+| GET | `/api/admin/stats` | ADMIN | Counts per status, average wait and service time, per service; optional `date` |
+| GET | `/api/admin/services` | ADMIN | All services, including inactive |
+| POST | `/api/admin/services` | ADMIN | Create a service |
+| PUT | `/api/admin/services/{id}` | ADMIN | Edit or deactivate a service |
 
 ## 7. Frontend architecture
 

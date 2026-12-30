@@ -111,7 +111,11 @@ public class TokenService {
     /** A customer may cancel only while still waiting; once called, the counter staff decide. */
     @Transactional
     public TokenResponse cancelMyToken(Long userId, Long tokenId) {
-        Token token = findOwnedToken(userId, tokenId);
+        // Locked read: an admin may be calling this very token right now.
+        // Whoever gets the lock first wins; the other then sees the new status.
+        Token token = tokenRepository.findByIdForUpdate(tokenId)
+                .orElseThrow(() -> new ResourceNotFoundException("Token not found"));
+        requireOwner(token, userId);
         if (token.getStatus() != TokenStatus.WAITING) {
             throw new ConflictException("Only a waiting token can be cancelled; this token is "
                     + token.getStatus().name());
@@ -130,10 +134,14 @@ public class TokenService {
     private Token findOwnedToken(Long userId, Long tokenId) {
         Token token = tokenRepository.findById(tokenId)
                 .orElseThrow(() -> new ResourceNotFoundException("Token not found"));
+        requireOwner(token, userId);
+        return token;
+    }
+
+    private void requireOwner(Token token, Long userId) {
         if (!token.getUser().getId().equals(userId)) {
             throw new AccessDeniedException("This token belongs to another customer");
         }
-        return token;
     }
 
     /**
