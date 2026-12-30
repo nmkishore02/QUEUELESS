@@ -220,10 +220,12 @@ writes a row to `token_status_history`.
 
 - Queues are per **service per day**. Numbers restart at 1 each day.
 - Format: `<service code>-<3-digit sequence>`, e.g. `A-007`.
-- The next number comes from `token_sequences`, read with a row lock
-  (`SELECT ... FOR UPDATE`) inside the same transaction that inserts the token.
-  Two customers clicking at the same instant therefore cannot receive the same
-  number.
+- The next number comes from `token_sequences`, advanced with a single atomic
+  statement (`INSERT ... ON DUPLICATE KEY UPDATE last_sequence = last_sequence + 1`)
+  inside the same transaction that inserts the token. MySQL holds the row lock
+  until that transaction ends, so two customers clicking at the same instant
+  cannot receive the same number. (A separate `SELECT ... FOR UPDATE` followed
+  by an insert was rejected: the first token of the day has no row to lock.)
 - A unique index on `(service_id, queue_date, sequence_no)` is the last line of
   defence.
 
@@ -249,6 +251,9 @@ estimatedWait   = (position - 1) × service.avg_service_minutes
 
 Both are **computed on read**, never stored, so they cannot go stale when
 someone ahead cancels. A CALLED token reports position 0 ("it's your turn").
+A token still active from an earlier day can never be served, so it is closed
+(CANCELLED, with a history note) the next time its owner uses the system.
+"Today" is decided by the configured zone (`APP_ZONE`, default `Asia/Kolkata`).
 Version 1 uses the configured average per service; using the measured average
 from completed tokens is a later enhancement.
 
@@ -265,7 +270,7 @@ write history. If the queue is empty the API returns 404 with a clear message.
 | POST | `/api/auth/register` | public | Register customer |
 | POST | `/api/auth/login` | public | Login, returns JWT |
 | GET | `/api/auth/me` | any | Current user profile |
-| GET | `/api/services` | any | List active services with waiting count |
+| GET | `/api/services` | any | List active services with waiting count and estimated wait |
 | POST | `/api/tokens` | CUSTOMER | Generate token `{serviceId}` |
 | GET | `/api/tokens/my` | CUSTOMER | My tokens (active + history) |
 | GET | `/api/tokens/{id}` | CUSTOMER (owner) | Token with position and estimated wait |

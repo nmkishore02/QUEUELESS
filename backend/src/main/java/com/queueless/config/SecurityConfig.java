@@ -19,6 +19,7 @@ import com.queueless.security.SecurityErrorWriter;
  * Who may call what.
  *   public          : health, register, login
  *   ADMIN only      : /api/admin/**
+ *   CUSTOMER only   : /api/tokens/**
  *   any logged-in   : everything else
  */
 @Configuration
@@ -39,6 +40,7 @@ public class SecurityConfig {
                         .requestMatchers("/api/health").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/auth/register", "/api/auth/login").permitAll()
                         .requestMatchers("/api/admin/**").hasRole("ADMIN")
+                        .requestMatchers("/api/tokens/**").hasRole("CUSTOMER")
                         .anyRequest().authenticated())
                 .exceptionHandling(handling -> handling
                         .authenticationEntryPoint(errorWriter)
