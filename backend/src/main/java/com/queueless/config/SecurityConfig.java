@@ -3,6 +3,7 @@ package com.queueless.config;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
+import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
 import org.springframework.security.config.http.SessionCreationPolicy;
@@ -32,6 +33,8 @@ public class SecurityConfig {
                 // CSRF protection targets cookie-based sessions. This API is
                 // stateless (token in a header), so it does not apply.
                 .csrf(AbstractHttpConfigurer::disable)
+                // Use the CorsConfigurationSource bean from CorsConfig.
+                .cors(Customizer.withDefaults())
                 // No HTTP session: every request must prove itself with its token.
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .formLogin(AbstractHttpConfigurer::disable)

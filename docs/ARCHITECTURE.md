@@ -4,15 +4,16 @@ Smart Queue Management System: customers take a queue token for a service and
 track their position; admins call, complete and cancel tokens and watch queue
 statistics.
 
-> Status: the backend (sections 3 to 6) is implemented and tested. The frontend
-> and the test deliverables in sections 7 and 8 are still plans. Progress is
+> Status: the backend (sections 3 to 6) is implemented and tested. The customer side
+> of the frontend (section 7) is implemented; the admin screens and the test
+> deliverables in section 8 are still plans. Progress is
 > tracked in [ROADMAP.md](ROADMAP.md).
 
 ## 1. System overview
 
 ```mermaid
 flowchart LR
-    B[Browser<br/>React SPA :5173] -- "JSON over HTTP<br/>Authorization: Bearer JWT" --> A[Spring Boot REST API :8090]
+    B[Browser<br/>React SPA :5174] -- "JSON over HTTP<br/>Authorization: Bearer JWT" --> A[Spring Boot REST API :8090]
     A -- "JPA / JDBC" --> D[(MySQL 8 :3306<br/>schema: queueless)]
     P[Postman / Newman] -- API tests --> A
     S[Selenium + TestNG] -- UI tests --> B
@@ -340,7 +341,7 @@ Checked on this machine on 2026-12-30:
 | Chrome | installed | For Selenium |
 | Git | 2.56 | Folder is not yet a repository |
 
-Ports: backend `8090` (8080 and 8081 are taken by other local applications; override with `SERVER_PORT`), frontend `5173`, MySQL `3306`.
+Ports: backend `8090` (8080 and 8081 are taken by other local applications; override with `SERVER_PORT`), frontend `5174` (5173 is also taken; the backend's CORS list names this origin, override with `CORS_ALLOWED_ORIGINS`), MySQL `3306`.
 
 Configuration: database credentials, JWT secret and the seeded admin's
 credentials are read from environment variables (with a git-ignored local

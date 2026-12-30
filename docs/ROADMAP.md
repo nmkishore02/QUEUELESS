@@ -13,7 +13,7 @@ Architecture reference: [ARCHITECTURE.md](ARCHITECTURE.md).
 | 2 | Authentication | Done 2026-12-30 – 39 of 39 tests pass; live HTTP check on port 8090 returned 201, 409, 400, 401, 200, 403 as specified |
 | 3 | Customer queue API | Done 2026-12-30 – 68 of 68 tests pass incl. 20-thread race test; live HTTP check matched every expected status and position |
 | 4 | Admin queue API | Done 2026-12-30 – 126 of 126 tests pass incl. 10-counter call-next race test; live HTTP check with the seeded admin matched every expected status |
-| 5 | Frontend – auth and customer dashboard | Not started |
+| 5 | Frontend – auth and customer dashboard | Done 2026-12-30 – full customer journey checked in a browser at desktop and 375 px widths against the real backend; 129 backend tests pass (CORS added) |
 | 6 | Frontend – admin dashboard | Not started |
 | 7 | Manual testing | Not started |
 | 8 | API testing (Postman) | Not started |
