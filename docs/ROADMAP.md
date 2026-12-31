@@ -16,7 +16,7 @@ Architecture reference: [ARCHITECTURE.md](ARCHITECTURE.md).
 | 5 | Frontend – auth and customer dashboard | Done 2026-12-30 – full customer journey checked in a browser at desktop and 375 px widths against the real backend; 129 backend tests pass (CORS added) |
 | 6 | Frontend – admin dashboard | Done 2026-12-30 – admin login, call next, complete, no-show, cancel, filters and statistics checked in a browser; customer screen updated within one polling interval |
 | 7 | Manual testing | Done 2026-12-30 – 64 cases executed, 57 passed first run, 7 defects found, fixed and retested (64/64); 137 backend tests pass |
-| 8 | API testing (Postman) | Not started |
+| 8 | API testing (Postman) | Done 2026-12-31 – 68 requests, 244 assertions, 0 failed with Newman on a reset database; rows checked in MySQL; HTML report in `docs/reports/api/` |
 | 9 | UI automation (Selenium + TestNG) | Not started |
 | 10 | Documentation and interview pack | Not started |
 

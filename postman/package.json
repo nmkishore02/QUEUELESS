@@ -1,0 +1,9 @@
+{
+  "name": "queueless-api-tests",
+  "private": true,
+  "description": "Runs the QUEUELESS Postman collection from the command line with Newman",
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}

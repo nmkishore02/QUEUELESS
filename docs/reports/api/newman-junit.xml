@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="QUEUELESS API" tests="68" time="1.116">
+  <testsuite name="0 Health / Health check" id="d9897ac8-aed8-4a3b-96a3-a34e774186d5" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.027">
+    <testcase name="Response is JSON" time="0.027" classname="0HealthHealthCheck"/>
+    <testcase name="Status code is 200" time="0.027" classname="0HealthHealthCheck"/>
+    <testcase name="Application and database are UP" time="0.027" classname="0HealthHealthCheck"/>
+    <testcase name="Responds within 2 seconds" time="0.027" classname="0HealthHealthCheck"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register customer 1 (valid)" id="643a92af-9c7c-48da-a984-1376f9a0d725" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.111">
+    <testcase name="Response is JSON" time="0.111" classname="1AuthenticationRegisterCustomer1Valid"/>
+    <testcase name="Status code is 201" time="0.111" classname="1AuthenticationRegisterCustomer1Valid"/>
+    <testcase name="Returns the new user as a CUSTOMER" time="0.111" classname="1AuthenticationRegisterCustomer1Valid"/>
+    <testcase name="Password is never returned" time="0.111" classname="1AuthenticationRegisterCustomer1Valid"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register duplicate email (upper case)" id="fb2d9e13-8e05-4d1d-a0aa-13e528b15e5e" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="1AuthenticationRegisterDuplicateEmailUpperCase"/>
+    <testcase name="Status code is 409" time="0.007" classname="1AuthenticationRegisterDuplicateEmailUpperCase"/>
+    <testcase name="Error body has the standard shape" time="0.007" classname="1AuthenticationRegisterDuplicateEmailUpperCase"/>
+    <testcase name="Message explains the problem" time="0.007" classname="1AuthenticationRegisterDuplicateEmailUpperCase"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register with invalid fields" id="c26c8678-9133-4e57-9f34-622437bc1323" timestamp="2026-12-31T03:45:02.170Z" tests="5" failures="0" errors="0" time="0.005">
+    <testcase name="Response is JSON" time="0.005" classname="1AuthenticationRegisterWithInvalidFields"/>
+    <testcase name="Status code is 400" time="0.005" classname="1AuthenticationRegisterWithInvalidFields"/>
+    <testcase name="Error body has the standard shape" time="0.005" classname="1AuthenticationRegisterWithInvalidFields"/>
+    <testcase name="Message explains the problem" time="0.005" classname="1AuthenticationRegisterWithInvalidFields"/>
+    <testcase name="Each bad field is reported" time="0.005" classname="1AuthenticationRegisterWithInvalidFields"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register with empty body" id="86aaeb96-7bdd-45b7-b587-9396f8ce546e" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="1AuthenticationRegisterWithEmptyBody"/>
+    <testcase name="Status code is 400" time="0.006" classname="1AuthenticationRegisterWithEmptyBody"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="1AuthenticationRegisterWithEmptyBody"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register with malformed JSON" id="fa3be895-378b-4470-a0bc-8dfc188bd4f3" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="Response is JSON" time="0.004" classname="1AuthenticationRegisterWithMalformedJson"/>
+    <testcase name="Status code is 400" time="0.004" classname="1AuthenticationRegisterWithMalformedJson"/>
+    <testcase name="Error body has the standard shape" time="0.004" classname="1AuthenticationRegisterWithMalformedJson"/>
+    <testcase name="Message explains the problem" time="0.004" classname="1AuthenticationRegisterWithMalformedJson"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register password over 72 bytes (BUG-001)" id="9392cfa7-e73e-4846-b9da-b95ad008da39" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="1AuthenticationRegisterPasswordOver72BytesBug001"/>
+    <testcase name="Status code is 400" time="0.006" classname="1AuthenticationRegisterPasswordOver72BytesBug001"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="1AuthenticationRegisterPasswordOver72BytesBug001"/>
+    <testcase name="Rejected as a password error, not a server error" time="0.006" classname="1AuthenticationRegisterPasswordOver72BytesBug001"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register name of one letter and a space (BUG-002)" id="6542c9ca-d59d-4379-a7ef-c80f8567e8ee" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.005">
+    <testcase name="Response is JSON" time="0.005" classname="1AuthenticationRegisterNameOfOneLetterAndASpaceBug002"/>
+    <testcase name="Status code is 400" time="0.005" classname="1AuthenticationRegisterNameOfOneLetterAndASpaceBug002"/>
+    <testcase name="Error body has the standard shape" time="0.005" classname="1AuthenticationRegisterNameOfOneLetterAndASpaceBug002"/>
+    <testcase name="Name rule is applied after trimming" time="0.005" classname="1AuthenticationRegisterNameOfOneLetterAndASpaceBug002"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Register customer 2 (email with spaces, no phone)" id="254d29ab-065a-4619-b6b5-857f68500870" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.109">
+    <testcase name="Response is JSON" time="0.109" classname="1AuthenticationRegisterCustomer2EmailWithSpacesNoPhone"/>
+    <testcase name="Status code is 201" time="0.109" classname="1AuthenticationRegisterCustomer2EmailWithSpacesNoPhone"/>
+    <testcase name="Email is trimmed (BUG-003) and empty phone is stored as null (BUG-004)" time="0.109" classname="1AuthenticationRegisterCustomer2EmailWithSpacesNoPhone"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Login with wrong password" id="b18f1c34-79fe-4bac-85df-a865a094066c" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.084">
+    <testcase name="Response is JSON" time="0.084" classname="1AuthenticationLoginWithWrongPassword"/>
+    <testcase name="Status code is 401" time="0.084" classname="1AuthenticationLoginWithWrongPassword"/>
+    <testcase name="Error body has the standard shape" time="0.084" classname="1AuthenticationLoginWithWrongPassword"/>
+    <testcase name="Message explains the problem" time="0.084" classname="1AuthenticationLoginWithWrongPassword"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Login with unknown email" id="af3da3e4-1f6a-4ffb-968a-7b54c38cdf1c" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="1AuthenticationLoginWithUnknownEmail"/>
+    <testcase name="Status code is 401" time="0.006" classname="1AuthenticationLoginWithUnknownEmail"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="1AuthenticationLoginWithUnknownEmail"/>
+    <testcase name="Message explains the problem" time="0.006" classname="1AuthenticationLoginWithUnknownEmail"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Login with empty fields" id="4363256b-0664-4182-9fb8-97ab63dad4b8" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="1AuthenticationLoginWithEmptyFields"/>
+    <testcase name="Status code is 400" time="0.003" classname="1AuthenticationLoginWithEmptyFields"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="1AuthenticationLoginWithEmptyFields"/>
+    <testcase name="Message explains the problem" time="0.003" classname="1AuthenticationLoginWithEmptyFields"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Login customer 1" id="a703b288-af01-4bd1-9e1c-830811ee575f" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.078">
+    <testcase name="Response is JSON" time="0.078" classname="1AuthenticationLoginCustomer1"/>
+    <testcase name="Status code is 200" time="0.078" classname="1AuthenticationLoginCustomer1"/>
+    <testcase name="Returns a Bearer JWT" time="0.078" classname="1AuthenticationLoginCustomer1"/>
+    <testcase name="User is customer 1" time="0.078" classname="1AuthenticationLoginCustomer1"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Login customer 2" id="08efac92-6111-4bfe-a065-418bb9609356" timestamp="2026-12-31T03:45:02.170Z" tests="2" failures="0" errors="0" time="0.084">
+    <testcase name="Response is JSON" time="0.084" classname="1AuthenticationLoginCustomer2"/>
+    <testcase name="Status code is 200" time="0.084" classname="1AuthenticationLoginCustomer2"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Login admin" id="7082edc0-59c4-44e5-be31-1deae16930da" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.080">
+    <testcase name="Response is JSON" time="0.080" classname="1AuthenticationLoginAdmin"/>
+    <testcase name="Status code is 200" time="0.080" classname="1AuthenticationLoginAdmin"/>
+    <testcase name="User has the ADMIN role" time="0.080" classname="1AuthenticationLoginAdmin"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Current user without a token" id="b93f9abc-f87a-4166-99c5-8aede277e4f9" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="1AuthenticationCurrentUserWithoutAToken"/>
+    <testcase name="Status code is 401" time="0.003" classname="1AuthenticationCurrentUserWithoutAToken"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="1AuthenticationCurrentUserWithoutAToken"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Current user with a tampered token" id="dc50ea8f-e761-4375-a71c-dae1a2de7c7d" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.005">
+    <testcase name="Response is JSON" time="0.005" classname="1AuthenticationCurrentUserWithATamperedToken"/>
+    <testcase name="Status code is 401" time="0.005" classname="1AuthenticationCurrentUserWithATamperedToken"/>
+    <testcase name="Error body has the standard shape" time="0.005" classname="1AuthenticationCurrentUserWithATamperedToken"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Current user (customer 1)" id="49dedd8b-82b9-4703-8344-d4907663d536" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="1AuthenticationCurrentUserCustomer1"/>
+    <testcase name="Status code is 200" time="0.007" classname="1AuthenticationCurrentUserCustomer1"/>
+    <testcase name="Returns the logged-in user" time="0.007" classname="1AuthenticationCurrentUserCustomer1"/>
+  </testsuite>
+  <testsuite name="1 Authentication / Wrong HTTP method" id="e18e96d5-e8d1-45a0-97ff-dcefd3a92816" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="1AuthenticationWrongHttpMethod"/>
+    <testcase name="Status code is 405" time="0.006" classname="1AuthenticationWrongHttpMethod"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="1AuthenticationWrongHttpMethod"/>
+  </testsuite>
+  <testsuite name="2 Services / List services without a token" id="0b4776ee-7dae-418d-8e08-056b45f822b8" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="Response is JSON" time="0.002" classname="2ServicesListServicesWithoutAToken"/>
+    <testcase name="Status code is 401" time="0.002" classname="2ServicesListServicesWithoutAToken"/>
+    <testcase name="Error body has the standard shape" time="0.002" classname="2ServicesListServicesWithoutAToken"/>
+  </testsuite>
+  <testsuite name="2 Services / List services" id="805487ba-8dc0-46ec-aad9-f203fadea66c" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="2ServicesListServices"/>
+    <testcase name="Status code is 200" time="0.007" classname="2ServicesListServices"/>
+    <testcase name="The four seeded services are listed" time="0.007" classname="2ServicesListServices"/>
+    <testcase name="Each service has queue information" time="0.007" classname="2ServicesListServices"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token without a token" id="5f986159-a1c4-4158-a8ac-d4f3ec856666" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="Response is JSON" time="0.002" classname="3TokensCustomerGenerateTokenWithoutAToken"/>
+    <testcase name="Status code is 401" time="0.002" classname="3TokensCustomerGenerateTokenWithoutAToken"/>
+    <testcase name="Error body has the standard shape" time="0.002" classname="3TokensCustomerGenerateTokenWithoutAToken"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token as admin" id="08157c0b-2de9-4b5b-aea3-c3a7f7624984" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="Response is JSON" time="0.002" classname="3TokensCustomerGenerateTokenAsAdmin"/>
+    <testcase name="Status code is 403" time="0.002" classname="3TokensCustomerGenerateTokenAsAdmin"/>
+    <testcase name="Error body has the standard shape" time="0.002" classname="3TokensCustomerGenerateTokenAsAdmin"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token without serviceId" id="71f53ca3-b73b-4c59-a432-72f6a5dab230" timestamp="2026-12-31T03:45:02.170Z" tests="5" failures="0" errors="0" time="0.004">
+    <testcase name="Response is JSON" time="0.004" classname="3TokensCustomerGenerateTokenWithoutServiceId"/>
+    <testcase name="Status code is 400" time="0.004" classname="3TokensCustomerGenerateTokenWithoutServiceId"/>
+    <testcase name="Error body has the standard shape" time="0.004" classname="3TokensCustomerGenerateTokenWithoutServiceId"/>
+    <testcase name="Message explains the problem" time="0.004" classname="3TokensCustomerGenerateTokenWithoutServiceId"/>
+    <testcase name="serviceId is reported" time="0.004" classname="3TokensCustomerGenerateTokenWithoutServiceId"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token for unknown service" id="5ea5e63f-d781-4ca2-8f60-0e52d3e947f5" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="3TokensCustomerGenerateTokenForUnknownService"/>
+    <testcase name="Status code is 404" time="0.007" classname="3TokensCustomerGenerateTokenForUnknownService"/>
+    <testcase name="Error body has the standard shape" time="0.007" classname="3TokensCustomerGenerateTokenForUnknownService"/>
+    <testcase name="Message explains the problem" time="0.007" classname="3TokensCustomerGenerateTokenForUnknownService"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token with decimal serviceId (BUG-006)" id="1cae0feb-84ea-4a50-ac5e-6651e6bc130b" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="3TokensCustomerGenerateTokenWithDecimalServiceIdBug006"/>
+    <testcase name="Status code is 400" time="0.003" classname="3TokensCustomerGenerateTokenWithDecimalServiceIdBug006"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="3TokensCustomerGenerateTokenWithDecimalServiceIdBug006"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token (customer 1)" id="c75a596f-148a-45c4-8be2-53f3b62f60f7" timestamp="2026-12-31T03:45:02.170Z" tests="5" failures="0" errors="0" time="0.040">
+    <testcase name="Response is JSON" time="0.040" classname="3TokensCustomerGenerateTokenCustomer1"/>
+    <testcase name="Status code is 201" time="0.040" classname="3TokensCustomerGenerateTokenCustomer1"/>
+    <testcase name="Token is WAITING with a number like B-001" time="0.040" classname="3TokensCustomerGenerateTokenCustomer1"/>
+    <testcase name="Position is last in the queue" time="0.040" classname="3TokensCustomerGenerateTokenCustomer1"/>
+    <testcase name="Estimated wait = tokens ahead x average minutes" time="0.040" classname="3TokensCustomerGenerateTokenCustomer1"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate duplicate token (customer 1)" id="eecf341e-30a6-4283-9383-f3af35194f17" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.010">
+    <testcase name="Response is JSON" time="0.010" classname="3TokensCustomerGenerateDuplicateTokenCustomer1"/>
+    <testcase name="Status code is 409" time="0.010" classname="3TokensCustomerGenerateDuplicateTokenCustomer1"/>
+    <testcase name="Error body has the standard shape" time="0.010" classname="3TokensCustomerGenerateDuplicateTokenCustomer1"/>
+    <testcase name="Message explains the problem" time="0.010" classname="3TokensCustomerGenerateDuplicateTokenCustomer1"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Verify stored: my tokens has exactly one active token" id="3e916ee6-14b6-4242-9d3b-6c329c360e6f" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.012">
+    <testcase name="Response is JSON" time="0.012" classname="3TokensCustomerVerifyStoredMyTokensHasExactlyOneActiveToken"/>
+    <testcase name="Status code is 200" time="0.012" classname="3TokensCustomerVerifyStoredMyTokensHasExactlyOneActiveToken"/>
+    <testcase name="One active token, the one just created (duplicate was not stored)" time="0.012" classname="3TokensCustomerVerifyStoredMyTokensHasExactlyOneActiveToken"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Generate token (customer 2)" id="9b439ebd-990b-4cd5-b16a-8521ee9a9397" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.039">
+    <testcase name="Response is JSON" time="0.039" classname="3TokensCustomerGenerateTokenCustomer2"/>
+    <testcase name="Status code is 201" time="0.039" classname="3TokensCustomerGenerateTokenCustomer2"/>
+    <testcase name="Customer 2 is directly behind customer 1" time="0.039" classname="3TokensCustomerGenerateTokenCustomer2"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Get own token" id="b61aee61-7b58-4306-a8a3-ffc3235ad6a0" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.011">
+    <testcase name="Response is JSON" time="0.011" classname="3TokensCustomerGetOwnToken"/>
+    <testcase name="Status code is 200" time="0.011" classname="3TokensCustomerGetOwnToken"/>
+    <testcase name="Returns token 1" time="0.011" classname="3TokensCustomerGetOwnToken"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Get another customer's token" id="13a3adb6-86f0-4764-9ed4-03e19fb0f5e9" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.008">
+    <testcase name="Response is JSON" time="0.008" classname="3TokensCustomerGetAnotherCustomersToken"/>
+    <testcase name="Status code is 403" time="0.008" classname="3TokensCustomerGetAnotherCustomersToken"/>
+    <testcase name="Error body has the standard shape" time="0.008" classname="3TokensCustomerGetAnotherCustomersToken"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Get unknown token" id="b410f62c-296f-4ad2-b9f9-c2e8586a2188" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="3TokensCustomerGetUnknownToken"/>
+    <testcase name="Status code is 404" time="0.007" classname="3TokensCustomerGetUnknownToken"/>
+    <testcase name="Error body has the standard shape" time="0.007" classname="3TokensCustomerGetUnknownToken"/>
+    <testcase name="Message explains the problem" time="0.007" classname="3TokensCustomerGetUnknownToken"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Get token with a non-numeric id (BUG-007)" id="d01bb955-1fda-4689-b05c-dfbb551c84c4" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.004">
+    <testcase name="Response is JSON" time="0.004" classname="3TokensCustomerGetTokenWithANonNumericIdBug007"/>
+    <testcase name="Status code is 400" time="0.004" classname="3TokensCustomerGetTokenWithANonNumericIdBug007"/>
+    <testcase name="Error body has the standard shape" time="0.004" classname="3TokensCustomerGetTokenWithANonNumericIdBug007"/>
+    <testcase name="Message explains the problem" time="0.004" classname="3TokensCustomerGetTokenWithANonNumericIdBug007"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Cancel another customer's token" id="7258e29e-9e4a-4904-ab84-581a005b4fc9" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="3TokensCustomerCancelAnotherCustomersToken"/>
+    <testcase name="Status code is 403" time="0.007" classname="3TokensCustomerCancelAnotherCustomersToken"/>
+    <testcase name="Error body has the standard shape" time="0.007" classname="3TokensCustomerCancelAnotherCustomersToken"/>
+  </testsuite>
+  <testsuite name="3 Tokens (customer) / Verify stored: token 1 is still WAITING" id="48f64029-2afb-43f6-a21b-bac76970bed7" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.012">
+    <testcase name="Response is JSON" time="0.012" classname="3TokensCustomerVerifyStoredToken1IsStillWaiting"/>
+    <testcase name="Status code is 200" time="0.012" classname="3TokensCustomerVerifyStoredToken1IsStillWaiting"/>
+    <testcase name="The refused cancel changed nothing" time="0.012" classname="3TokensCustomerVerifyStoredToken1IsStillWaiting"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Admin tokens without a token" id="334fde75-84e5-4e5a-bca7-175d6b17c360" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="Response is JSON" time="0.002" classname="4AdminQueueAdminTokensWithoutAToken"/>
+    <testcase name="Status code is 401" time="0.002" classname="4AdminQueueAdminTokensWithoutAToken"/>
+    <testcase name="Error body has the standard shape" time="0.002" classname="4AdminQueueAdminTokensWithoutAToken"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Admin tokens as a customer" id="4997ffff-b03e-4af1-96e2-89bf1201d520" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.002">
+    <testcase name="Response is JSON" time="0.002" classname="4AdminQueueAdminTokensAsACustomer"/>
+    <testcase name="Status code is 403" time="0.002" classname="4AdminQueueAdminTokensAsACustomer"/>
+    <testcase name="Error body has the standard shape" time="0.002" classname="4AdminQueueAdminTokensAsACustomer"/>
+    <testcase name="Message explains the problem" time="0.002" classname="4AdminQueueAdminTokensAsACustomer"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Call next as a customer" id="78dc3c5e-4030-44df-9765-1e0be3fe0996" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="4AdminQueueCallNextAsACustomer"/>
+    <testcase name="Status code is 403" time="0.003" classname="4AdminQueueCallNextAsACustomer"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="4AdminQueueCallNextAsACustomer"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Statistics before" id="a3023d4c-ebb3-49b0-92f7-3b3f2b416ba9" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.008">
+    <testcase name="Response is JSON" time="0.008" classname="4AdminQueueStatisticsBefore"/>
+    <testcase name="Status code is 200" time="0.008" classname="4AdminQueueStatisticsBefore"/>
+    <testcase name="Totals add up" time="0.008" classname="4AdminQueueStatisticsBefore"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / List active tokens for the service" id="f18fa245-ab26-4a4e-ac36-79ec18965f42" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="4AdminQueueListActiveTokensForTheService"/>
+    <testcase name="Status code is 200" time="0.007" classname="4AdminQueueListActiveTokensForTheService"/>
+    <testcase name="Both new tokens are waiting, in order" time="0.007" classname="4AdminQueueListActiveTokensForTheService"/>
+    <testcase name="Rows carry customer details and only WAITING status" time="0.007" classname="4AdminQueueListActiveTokensForTheService"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / List tokens with an invalid status filter" id="bd2dd39d-0448-4f24-b23c-5e9b10829a3b" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="4AdminQueueListTokensWithAnInvalidStatusFilter"/>
+    <testcase name="Status code is 400" time="0.003" classname="4AdminQueueListTokensWithAnInvalidStatusFilter"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="4AdminQueueListTokensWithAnInvalidStatusFilter"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Complete a WAITING token (illegal move)" id="b5ee0178-ca29-4554-872e-6323838bb850" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="4AdminQueueCompleteAWaitingTokenIllegalMove"/>
+    <testcase name="Status code is 409" time="0.007" classname="4AdminQueueCompleteAWaitingTokenIllegalMove"/>
+    <testcase name="Error body has the standard shape" time="0.007" classname="4AdminQueueCompleteAWaitingTokenIllegalMove"/>
+    <testcase name="Message explains the problem" time="0.007" classname="4AdminQueueCompleteAWaitingTokenIllegalMove"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Set CALLED through the status endpoint" id="5032a1ca-c968-4072-a1d5-366934b691b7" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="4AdminQueueSetCalledThroughTheStatusEndpoint"/>
+    <testcase name="Status code is 409" time="0.006" classname="4AdminQueueSetCalledThroughTheStatusEndpoint"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="4AdminQueueSetCalledThroughTheStatusEndpoint"/>
+    <testcase name="Message explains the problem" time="0.006" classname="4AdminQueueSetCalledThroughTheStatusEndpoint"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Update status with an unknown value" id="a7d73c30-3ad5-472f-b31e-0c1f37f3e1ab" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.004">
+    <testcase name="Response is JSON" time="0.004" classname="4AdminQueueUpdateStatusWithAnUnknownValue"/>
+    <testcase name="Status code is 400" time="0.004" classname="4AdminQueueUpdateStatusWithAnUnknownValue"/>
+    <testcase name="Error body has the standard shape" time="0.004" classname="4AdminQueueUpdateStatusWithAnUnknownValue"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Update status with no status" id="9bc48e09-9886-4c83-889b-00755e309c27" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.005">
+    <testcase name="Response is JSON" time="0.005" classname="4AdminQueueUpdateStatusWithNoStatus"/>
+    <testcase name="Status code is 400" time="0.005" classname="4AdminQueueUpdateStatusWithNoStatus"/>
+    <testcase name="Error body has the standard shape" time="0.005" classname="4AdminQueueUpdateStatusWithNoStatus"/>
+    <testcase name="Message explains the problem" time="0.005" classname="4AdminQueueUpdateStatusWithNoStatus"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Update status of unknown token" id="4a488392-99ec-4be7-816e-78386ae59fa4" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.030">
+    <testcase name="Response is JSON" time="0.030" classname="4AdminQueueUpdateStatusOfUnknownToken"/>
+    <testcase name="Status code is 404" time="0.030" classname="4AdminQueueUpdateStatusOfUnknownToken"/>
+    <testcase name="Error body has the standard shape" time="0.030" classname="4AdminQueueUpdateStatusOfUnknownToken"/>
+    <testcase name="Message explains the problem" time="0.030" classname="4AdminQueueUpdateStatusOfUnknownToken"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Call next for unknown service" id="76cee249-b8c9-4d02-a965-942a8f7c17cf" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="4AdminQueueCallNextForUnknownService"/>
+    <testcase name="Status code is 404" time="0.006" classname="4AdminQueueCallNextForUnknownService"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="4AdminQueueCallNextForUnknownService"/>
+    <testcase name="Message explains the problem" time="0.006" classname="4AdminQueueCallNextForUnknownService"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Call next" id="2d95f199-2719-44a5-8822-39d246bc3b49" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.032">
+    <testcase name="Response is JSON" time="0.032" classname="4AdminQueueCallNext"/>
+    <testcase name="Status code is 200" time="0.032" classname="4AdminQueueCallNext"/>
+    <testcase name="A token is now CALLED with a called time" time="0.032" classname="4AdminQueueCallNext"/>
+    <testcase name="It is the longest-waiting token (token 1 on a clean queue)" time="0.032" classname="4AdminQueueCallNext"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Verify stored: customer 1 sees CALLED" id="2ec74a6e-e96f-46d9-9870-64b60677a980" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.009">
+    <testcase name="Response is JSON" time="0.009" classname="4AdminQueueVerifyStoredCustomer1SeesCalled"/>
+    <testcase name="Status code is 200" time="0.009" classname="4AdminQueueVerifyStoredCustomer1SeesCalled"/>
+    <testcase name="Status CALLED, position 0, no wait" time="0.009" classname="4AdminQueueVerifyStoredCustomer1SeesCalled"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Verify stored: customer 2 moved up one place" id="02cd3140-b2cd-4144-80b1-ab2a0ec0bf71" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.013">
+    <testcase name="Response is JSON" time="0.013" classname="4AdminQueueVerifyStoredCustomer2MovedUpOnePlace"/>
+    <testcase name="Status code is 200" time="0.013" classname="4AdminQueueVerifyStoredCustomer2MovedUpOnePlace"/>
+    <testcase name="Position decreased by one" time="0.013" classname="4AdminQueueVerifyStoredCustomer2MovedUpOnePlace"/>
+    <testcase name="Wait recalculated" time="0.013" classname="4AdminQueueVerifyStoredCustomer2MovedUpOnePlace"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Customer cancels a CALLED token" id="8a2b1e74-658e-4686-bd07-8b2e5e77fb63" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.007">
+    <testcase name="Response is JSON" time="0.007" classname="4AdminQueueCustomerCancelsACalledToken"/>
+    <testcase name="Status code is 409" time="0.007" classname="4AdminQueueCustomerCancelsACalledToken"/>
+    <testcase name="Error body has the standard shape" time="0.007" classname="4AdminQueueCustomerCancelsACalledToken"/>
+    <testcase name="Message explains the problem" time="0.007" classname="4AdminQueueCustomerCancelsACalledToken"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Complete the called token" id="62c9ee0f-f25f-457a-a5b1-99b9faee34af" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.015">
+    <testcase name="Response is JSON" time="0.015" classname="4AdminQueueCompleteTheCalledToken"/>
+    <testcase name="Status code is 200" time="0.015" classname="4AdminQueueCompleteTheCalledToken"/>
+    <testcase name="Status COMPLETED with a completed time" time="0.015" classname="4AdminQueueCompleteTheCalledToken"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Complete it again (already finished)" id="ac26fa81-63be-4f50-9563-aa686171d98d" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="4AdminQueueCompleteItAgainAlreadyFinished"/>
+    <testcase name="Status code is 409" time="0.006" classname="4AdminQueueCompleteItAgainAlreadyFinished"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="4AdminQueueCompleteItAgainAlreadyFinished"/>
+    <testcase name="Message explains the problem" time="0.006" classname="4AdminQueueCompleteItAgainAlreadyFinished"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Verify stored: history of token 1" id="168708f0-46d5-44d5-a4c8-3550f6f9787e" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.008">
+    <testcase name="Response is JSON" time="0.008" classname="4AdminQueueVerifyStoredHistoryOfToken1"/>
+    <testcase name="Status code is 200" time="0.008" classname="4AdminQueueVerifyStoredHistoryOfToken1"/>
+    <testcase name="Three changes in order: WAITING, CALLED, COMPLETED" time="0.008" classname="4AdminQueueVerifyStoredHistoryOfToken1"/>
+    <testcase name="Who changed it and the note are recorded" time="0.008" classname="4AdminQueueVerifyStoredHistoryOfToken1"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / History as a customer" id="1c33517b-27bc-4967-92e6-18126961b67d" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="Response is JSON" time="0.002" classname="4AdminQueueHistoryAsACustomer"/>
+    <testcase name="Status code is 403" time="0.002" classname="4AdminQueueHistoryAsACustomer"/>
+    <testcase name="Error body has the standard shape" time="0.002" classname="4AdminQueueHistoryAsACustomer"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Customer 2 cancels own token" id="92661720-4cda-4262-82a2-bf4e2f2ec275" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.012">
+    <testcase name="Response is JSON" time="0.012" classname="4AdminQueueCustomer2CancelsOwnToken"/>
+    <testcase name="Status code is 200" time="0.012" classname="4AdminQueueCustomer2CancelsOwnToken"/>
+    <testcase name="Status CANCELLED, no position" time="0.012" classname="4AdminQueueCustomer2CancelsOwnToken"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Customer 2 cancels again" id="426ec872-a806-424b-94a6-ec1e48468dbe" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="4AdminQueueCustomer2CancelsAgain"/>
+    <testcase name="Status code is 409" time="0.006" classname="4AdminQueueCustomer2CancelsAgain"/>
+    <testcase name="Error body has the standard shape" time="0.006" classname="4AdminQueueCustomer2CancelsAgain"/>
+    <testcase name="Message explains the problem" time="0.006" classname="4AdminQueueCustomer2CancelsAgain"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Customer 1 takes a new token after completion" id="608a9f2c-50ad-4649-aa5d-a133bd9d3d0f" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.022">
+    <testcase name="Response is JSON" time="0.022" classname="4AdminQueueCustomer1TakesANewTokenAfterCompletion"/>
+    <testcase name="Status code is 201" time="0.022" classname="4AdminQueueCustomer1TakesANewTokenAfterCompletion"/>
+    <testcase name="A new, higher token number is issued" time="0.022" classname="4AdminQueueCustomer1TakesANewTokenAfterCompletion"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Call next (token 3)" id="48b25e82-36c3-400d-8629-aa90b6f101d1" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.023">
+    <testcase name="Response is JSON" time="0.023" classname="4AdminQueueCallNextToken3"/>
+    <testcase name="Status code is 200" time="0.023" classname="4AdminQueueCallNextToken3"/>
+    <testcase name="Token 3 is called" time="0.023" classname="4AdminQueueCallNextToken3"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Mark no-show" id="e0355fad-4b79-4ef3-bde5-05d7d04b4e57" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.025">
+    <testcase name="Response is JSON" time="0.025" classname="4AdminQueueMarkNoShow"/>
+    <testcase name="Status code is 200" time="0.025" classname="4AdminQueueMarkNoShow"/>
+    <testcase name="Status NO_SHOW" time="0.025" classname="4AdminQueueMarkNoShow"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Call next on an empty queue" id="66e34d67-f054-44a5-8e53-0f70380c79b8" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.009">
+    <testcase name="Response is JSON" time="0.009" classname="4AdminQueueCallNextOnAnEmptyQueue"/>
+    <testcase name="Status code is 404" time="0.009" classname="4AdminQueueCallNextOnAnEmptyQueue"/>
+    <testcase name="Error body has the standard shape" time="0.009" classname="4AdminQueueCallNextOnAnEmptyQueue"/>
+    <testcase name="Message explains the problem" time="0.009" classname="4AdminQueueCallNextOnAnEmptyQueue"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Statistics after" id="a22bc8b8-acc5-44db-8be8-80e36f0e12c3" timestamp="2026-12-31T03:45:02.170Z" tests="5" failures="0" errors="0" time="0.008">
+    <testcase name="Response is JSON" time="0.008" classname="4AdminQueueStatisticsAfter"/>
+    <testcase name="Status code is 200" time="0.008" classname="4AdminQueueStatisticsAfter"/>
+    <testcase name="One token was added since (token 3)" time="0.008" classname="4AdminQueueStatisticsAfter"/>
+    <testcase name="One completed, one cancelled, one no-show" time="0.008" classname="4AdminQueueStatisticsAfter"/>
+    <testcase name="The two tokens that were waiting are no longer waiting" time="0.008" classname="4AdminQueueStatisticsAfter"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Statistics with an invalid date (BUG-007)" id="77d3e735-8e73-4a63-9378-567bc43ba6bb" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="4AdminQueueStatisticsWithAnInvalidDateBug007"/>
+    <testcase name="Status code is 400" time="0.003" classname="4AdminQueueStatisticsWithAnInvalidDateBug007"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="4AdminQueueStatisticsWithAnInvalidDateBug007"/>
+    <testcase name="Message explains the problem" time="0.003" classname="4AdminQueueStatisticsWithAnInvalidDateBug007"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / List all services (admin)" id="b7d72c91-6097-45a3-bcb2-08d0fd97d264" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.006">
+    <testcase name="Response is JSON" time="0.006" classname="4AdminQueueListAllServicesAdmin"/>
+    <testcase name="Status code is 200" time="0.006" classname="4AdminQueueListAllServicesAdmin"/>
+    <testcase name="Includes the active flag" time="0.006" classname="4AdminQueueListAllServicesAdmin"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Create service with invalid fields" id="9684a674-a17e-4380-ac6f-cd60eb03c6c8" timestamp="2026-12-31T03:45:02.170Z" tests="5" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="4AdminQueueCreateServiceWithInvalidFields"/>
+    <testcase name="Status code is 400" time="0.003" classname="4AdminQueueCreateServiceWithInvalidFields"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="4AdminQueueCreateServiceWithInvalidFields"/>
+    <testcase name="Message explains the problem" time="0.003" classname="4AdminQueueCreateServiceWithInvalidFields"/>
+    <testcase name="Each bad field is reported" time="0.003" classname="4AdminQueueCreateServiceWithInvalidFields"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Create service with an existing code" id="4afa3adc-7236-456f-8f3a-c75db6106bf9" timestamp="2026-12-31T03:45:02.170Z" tests="4" failures="0" errors="0" time="0.008">
+    <testcase name="Response is JSON" time="0.008" classname="4AdminQueueCreateServiceWithAnExistingCode"/>
+    <testcase name="Status code is 409" time="0.008" classname="4AdminQueueCreateServiceWithAnExistingCode"/>
+    <testcase name="Error body has the standard shape" time="0.008" classname="4AdminQueueCreateServiceWithAnExistingCode"/>
+    <testcase name="Message explains the problem" time="0.008" classname="4AdminQueueCreateServiceWithAnExistingCode"/>
+  </testsuite>
+  <testsuite name="4 Admin queue / Create service as a customer" id="c3ad3030-e8ec-49ec-af59-f561f29e6c99" timestamp="2026-12-31T03:45:02.170Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="Response is JSON" time="0.003" classname="4AdminQueueCreateServiceAsACustomer"/>
+    <testcase name="Status code is 403" time="0.003" classname="4AdminQueueCreateServiceAsACustomer"/>
+    <testcase name="Error body has the standard shape" time="0.003" classname="4AdminQueueCreateServiceAsACustomer"/>
+  </testsuite>
+</testsuites>
