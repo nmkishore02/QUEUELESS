@@ -27,4 +27,11 @@ public record ServiceRequest(
         Integer avgServiceMinutes,
 
         Boolean active) {
+
+    /** Trim before validation, so the rules apply to the values that are stored. */
+    public ServiceRequest {
+        name = name == null ? null : name.trim();
+        code = code == null ? null : code.trim();
+        description = description == null ? null : description.trim();
+    }
 }

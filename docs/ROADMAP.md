@@ -15,7 +15,7 @@ Architecture reference: [ARCHITECTURE.md](ARCHITECTURE.md).
 | 4 | Admin queue API | Done 2026-12-30 – 126 of 126 tests pass incl. 10-counter call-next race test; live HTTP check with the seeded admin matched every expected status |
 | 5 | Frontend – auth and customer dashboard | Done 2026-12-30 – full customer journey checked in a browser at desktop and 375 px widths against the real backend; 129 backend tests pass (CORS added) |
 | 6 | Frontend – admin dashboard | Done 2026-12-30 – admin login, call next, complete, no-show, cancel, filters and statistics checked in a browser; customer screen updated within one polling interval |
-| 7 | Manual testing | Not started |
+| 7 | Manual testing | Done 2026-12-30 – 64 cases executed, 57 passed first run, 7 defects found, fixed and retested (64/64); 137 backend tests pass |
 | 8 | API testing (Postman) | Not started |
 | 9 | UI automation (Selenium + TestNG) | Not started |
 | 10 | Documentation and interview pack | Not started |
