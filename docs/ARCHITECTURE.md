@@ -6,7 +6,7 @@ statistics.
 
 > Status: the backend (sections 3 to 6) is implemented and tested. The frontend
 > (section 7) is implemented for customers and admins; service management has
-> an API but no screen. The test deliverables in section 8 are still plans. Progress is
+> an API but no screen. The test deliverables in section 8 are built: see `docs/manual-testing/`, `postman/` and `automation-tests/`. Progress is
 > tracked in [ROADMAP.md](ROADMAP.md).
 
 ## 1. System overview

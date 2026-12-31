@@ -18,7 +18,7 @@ Architecture reference: [ARCHITECTURE.md](ARCHITECTURE.md).
 | 7 | Manual testing | Done 2026-12-30 – 64 cases executed, 57 passed first run, 7 defects found, fixed and retested (64/64); 137 backend tests pass |
 | 8 | API testing (Postman) | Done 2026-12-31 – 68 requests, 244 assertions, 0 failed with Newman on a reset database; rows checked in MySQL; HTML report in `docs/reports/api/` |
 | 9 | UI automation (Selenium + TestNG) | Done 2026-12-31 – 35 test runs pass in headless Chrome (smoke: 7); screenshot-on-failure checked with a forced failure; Extent report in `docs/reports/ui/` |
-| 10 | Documentation and interview pack | Not started |
+| 10 | Documentation and interview pack | Done 2026-12-31 – README with screenshots, API reference, interview notes, saved reports. Not pushed to GitHub |
 
 Architecture and roadmap documents: written 2026-12-30.
 
