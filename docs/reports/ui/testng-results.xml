@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="35" passed="35" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-31T09:20:11 IST" name="QUEUELESS regression" finished-at="2026-12-31T09:22:13 IST" duration-ms="121824">
+    <groups>
+      <group name="regression">
+        <method signature="LoginTest.adminLoginOpensAdminDashboard()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="adminLoginOpensAdminDashboard" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.customerCannotOpenAdminPage()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="customerCannotOpenAdminPage" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.customerLoginOpensCustomerDashboard()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="customerLoginOpensCustomerDashboard" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.dashboardNeedsLogin()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="dashboardNeedsLogin" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.emptyFormShowsRequiredMessages()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="emptyFormShowsRequiredMessages" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.logoutEndsTheSession()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="logoutEndsTheSession" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.unknownEmailGetsTheSameMessage()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="unknownEmailGetsTheSameMessage" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.wrongPasswordIsRejected()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="wrongPasswordIsRejected" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="RegistrationTest.duplicateEmailIsRejected()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" name="duplicateEmailIsRejected" class="com.queueless.automation.tests.RegistrationTest"/>
+        <method signature="RegistrationTest.emptyFormShowsRequiredMessages()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" name="emptyFormShowsRequiredMessages" class="com.queueless.automation.tests.RegistrationTest"/>
+        <method signature="RegistrationTest.invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" name="invalidValueIsRejected" class="com.queueless.automation.tests.RegistrationTest"/>
+        <method signature="RegistrationTest.validRegistrationLeadsToLogin()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" name="validRegistrationLeadsToLogin" class="com.queueless.automation.tests.RegistrationTest"/>
+        <method signature="QueueStatusTest.completedTokenMovesToHistory()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" name="completedTokenMovesToHistory" class="com.queueless.automation.tests.QueueStatusTest"/>
+        <method signature="QueueStatusTest.customerIsToldWhenCalled()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" name="customerIsToldWhenCalled" class="com.queueless.automation.tests.QueueStatusTest"/>
+        <method signature="QueueStatusTest.positionMovesUpWhenCustomerAheadCancels()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" name="positionMovesUpWhenCustomerAheadCancels" class="com.queueless.automation.tests.QueueStatusTest"/>
+        <method signature="QueueStatusTest.positionMovesUpWhenCustomerAheadIsCalled()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" name="positionMovesUpWhenCustomerAheadIsCalled" class="com.queueless.automation.tests.QueueStatusTest"/>
+        <method signature="TokenGenerationTest.cancelTokenMovesItToHistory()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="cancelTokenMovesItToHistory" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="TokenGenerationTest.dismissingTheCancelDialogKeepsTheToken()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="dismissingTheCancelDialogKeepsTheToken" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="TokenGenerationTest.duplicateTokenIsPrevented()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="duplicateTokenIsPrevented" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="TokenGenerationTest.firstTokenIsPositionOne()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="firstTokenIsPositionOne" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="TokenGenerationTest.positionAndWaitCountCustomersAhead()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="positionAndWaitCountCustomersAhead" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="TokenGenerationTest.tokensForTwoServices()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="tokensForTwoServices" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="AdminOperationsTest.activeTokensAreListed()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="activeTokensAreListed" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.callNextCallsTheFirstInLine()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="callNextCallsTheFirstInLine" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.callNextIsDisabledForAnEmptyQueue()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="callNextIsDisabledForAnEmptyQueue" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.cancelWaitingToken()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="cancelWaitingToken" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.completeCalledToken()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="completeCalledToken" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.dismissingNoShowKeepsTheToken()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="dismissingNoShowKeepsTheToken" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.filtersNarrowTheList()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="filtersNarrowTheList" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.markNoShow()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="markNoShow" class="com.queueless.automation.tests.AdminOperationsTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="LoginTest.adminLoginOpensAdminDashboard()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="adminLoginOpensAdminDashboard" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="LoginTest.customerLoginOpensCustomerDashboard()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" name="customerLoginOpensCustomerDashboard" class="com.queueless.automation.tests.LoginTest"/>
+        <method signature="RegistrationTest.validRegistrationLeadsToLogin()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" name="validRegistrationLeadsToLogin" class="com.queueless.automation.tests.RegistrationTest"/>
+        <method signature="QueueStatusTest.positionMovesUpWhenCustomerAheadCancels()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" name="positionMovesUpWhenCustomerAheadCancels" class="com.queueless.automation.tests.QueueStatusTest"/>
+        <method signature="TokenGenerationTest.firstTokenIsPositionOne()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" name="firstTokenIsPositionOne" class="com.queueless.automation.tests.TokenGenerationTest"/>
+        <method signature="AdminOperationsTest.activeTokensAreListed()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="activeTokensAreListed" class="com.queueless.automation.tests.AdminOperationsTest"/>
+        <method signature="AdminOperationsTest.callNextCallsTheFirstInLine()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" name="callNextCallsTheFirstInLine" class="com.queueless.automation.tests.AdminOperationsTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-31T09:20:11 IST" name="Registration and login" finished-at="2026-12-31T09:20:49 IST" duration-ms="38390">
+      <class name="com.queueless.automation.tests.RegistrationTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:11 IST" name="startBrowser" finished-at="2026-12-31T09:20:14 IST" duration-ms="3408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="duplicateEmailIsRejected()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:14 IST" name="duplicateEmailIsRejected" description="An email that is already registered is refused, whatever its letter case" finished-at="2026-12-31T09:20:16 IST" duration-ms="1934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- duplicateEmailIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:16 IST" name="closeBrowser" finished-at="2026-12-31T09:20:16 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:16 IST" name="startBrowser" finished-at="2026-12-31T09:20:17 IST" duration-ms="602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="emptyFormShowsRequiredMessages()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:17 IST" name="emptyFormShowsRequiredMessages" description="Submitting an empty form shows a message on each required field" finished-at="2026-12-31T09:20:18 IST" duration-ms="764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFormShowsRequiredMessages -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:18 IST" name="closeBrowser" finished-at="2026-12-31T09:20:18 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:18 IST" name="startBrowser" finished-at="2026-12-31T09:20:18 IST" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:18 IST" name="invalidValueIsRejected" description="Each invalid value is rejected with a message on the right field" data-provider="invalidRegistrations" finished-at="2026-12-31T09:20:19 IST" duration-ms="853" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[email without domain]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asha Rao]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[asha@]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[email]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Enter a valid email address]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidValueIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:19 IST" name="closeBrowser" finished-at="2026-12-31T09:20:19 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:19 IST" name="startBrowser" finished-at="2026-12-31T09:20:20 IST" duration-ms="574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:20 IST" name="invalidValueIsRejected" description="Each invalid value is rejected with a message on the right field" data-provider="invalidRegistrations" finished-at="2026-12-31T09:20:21 IST" duration-ms="1088" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[password too short]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asha Rao]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[asha@test.local]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Ab1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Ab1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[password]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Password must be 8 to 72 characters]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidValueIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:21 IST" name="closeBrowser" finished-at="2026-12-31T09:20:21 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:21 IST" name="startBrowser" finished-at="2026-12-31T09:20:22 IST" duration-ms="697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:22 IST" name="invalidValueIsRejected" description="Each invalid value is rejected with a message on the right field" data-provider="invalidRegistrations" finished-at="2026-12-31T09:20:23 IST" duration-ms="1259" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[password without a digit]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asha Rao]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[asha@test.local]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[abcdefgh]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[abcdefgh]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[password]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Password must contain at least one letter and one digit]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidValueIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:23 IST" name="closeBrowser" finished-at="2026-12-31T09:20:23 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:23 IST" name="startBrowser" finished-at="2026-12-31T09:20:24 IST" duration-ms="555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:24 IST" name="invalidValueIsRejected" description="Each invalid value is rejected with a message on the right field" data-provider="invalidRegistrations" finished-at="2026-12-31T09:20:25 IST" duration-ms="1000" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[passwords differ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asha Rao]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[asha@test.local]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Passw0rd2]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[confirm]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Passwords do not match]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidValueIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:25 IST" name="closeBrowser" finished-at="2026-12-31T09:20:25 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:25 IST" name="startBrowser" finished-at="2026-12-31T09:20:26 IST" duration-ms="587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:26 IST" name="invalidValueIsRejected" description="Each invalid value is rejected with a message on the right field" data-provider="invalidRegistrations" finished-at="2026-12-31T09:20:27 IST" duration-ms="1097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[phone with 5 digits]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asha Rao]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[asha@test.local]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[98765]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[phone]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Phone must be exactly 10 digits]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidValueIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:27 IST" name="closeBrowser" finished-at="2026-12-31T09:20:27 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:27 IST" name="startBrowser" finished-at="2026-12-31T09:20:27 IST" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="invalidValueIsRejected(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:27 IST" name="invalidValueIsRejected" description="Each invalid value is rejected with a message on the right field" data-provider="invalidRegistrations" finished-at="2026-12-31T09:20:28 IST" duration-ms="1036" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[one-letter name]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[A]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[asha@test.local]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Passw0rd1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[fullname]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Full name must be 2 to 100 characters]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidValueIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:28 IST" name="closeBrowser" finished-at="2026-12-31T09:20:29 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:29 IST" name="startBrowser" finished-at="2026-12-31T09:20:29 IST" duration-ms="615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="validRegistrationLeadsToLogin()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:29 IST" name="validRegistrationLeadsToLogin" description="A visitor can register and is taken to Login with the email filled in" finished-at="2026-12-31T09:20:32 IST" duration-ms="2446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validRegistrationLeadsToLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.RegistrationTest@6bbe85a8]" started-at="2026-12-31T09:20:32 IST" name="closeBrowser" finished-at="2026-12-31T09:20:32 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.queueless.automation.tests.RegistrationTest -->
+      <class name="com.queueless.automation.tests.LoginTest">
+        <test-method is-config="true" signature="createCustomer()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:32 IST" name="createCustomer" finished-at="2026-12-31T09:20:32 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createCustomer -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:32 IST" name="startBrowser" finished-at="2026-12-31T09:20:32 IST" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="adminLoginOpensAdminDashboard()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:32 IST" name="adminLoginOpensAdminDashboard" description="An administrator logs in and lands on the admin dashboard" finished-at="2026-12-31T09:20:34 IST" duration-ms="1411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminLoginOpensAdminDashboard -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:34 IST" name="closeBrowser" finished-at="2026-12-31T09:20:34 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:34 IST" name="startBrowser" finished-at="2026-12-31T09:20:35 IST" duration-ms="617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="customerCannotOpenAdminPage()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:35 IST" name="customerCannotOpenAdminPage" description="A customer who opens the admin address is sent back to their own dashboard" finished-at="2026-12-31T09:20:37 IST" duration-ms="1914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerCannotOpenAdminPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:37 IST" name="closeBrowser" finished-at="2026-12-31T09:20:37 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:37 IST" name="startBrowser" finished-at="2026-12-31T09:20:37 IST" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="customerLoginOpensCustomerDashboard()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:37 IST" name="customerLoginOpensCustomerDashboard" description="A customer logs in and lands on the customer dashboard" finished-at="2026-12-31T09:20:39 IST" duration-ms="1386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerLoginOpensCustomerDashboard -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:39 IST" name="closeBrowser" finished-at="2026-12-31T09:20:39 IST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:39 IST" name="startBrowser" finished-at="2026-12-31T09:20:39 IST" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="dashboardNeedsLogin()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:39 IST" name="dashboardNeedsLogin" description="Opening the dashboard without logging in sends the visitor to Login" finished-at="2026-12-31T09:20:40 IST" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardNeedsLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:40 IST" name="closeBrowser" finished-at="2026-12-31T09:20:40 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:40 IST" name="startBrowser" finished-at="2026-12-31T09:20:41 IST" duration-ms="975" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="emptyFormShowsRequiredMessages()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:41 IST" name="emptyFormShowsRequiredMessages" description="An empty form shows a message on both fields" finished-at="2026-12-31T09:20:42 IST" duration-ms="753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFormShowsRequiredMessages -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:42 IST" name="closeBrowser" finished-at="2026-12-31T09:20:42 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:42 IST" name="startBrowser" finished-at="2026-12-31T09:20:43 IST" duration-ms="732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="logoutEndsTheSession()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:43 IST" name="logoutEndsTheSession" description="After logging out the dashboard is protected again" finished-at="2026-12-31T09:20:45 IST" duration-ms="1826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutEndsTheSession -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:45 IST" name="closeBrowser" finished-at="2026-12-31T09:20:45 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:45 IST" name="startBrowser" finished-at="2026-12-31T09:20:46 IST" duration-ms="577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="unknownEmailGetsTheSameMessage()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:46 IST" name="unknownEmailGetsTheSameMessage" description="An unknown email gets the same message as a wrong password, so emails cannot be guessed" finished-at="2026-12-31T09:20:47 IST" duration-ms="1365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- unknownEmailGetsTheSameMessage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:47 IST" name="closeBrowser" finished-at="2026-12-31T09:20:47 IST" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:47 IST" name="startBrowser" finished-at="2026-12-31T09:20:48 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="wrongPasswordIsRejected()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:48 IST" name="wrongPasswordIsRejected" description="A wrong password shows a general error and stays on Login" finished-at="2026-12-31T09:20:49 IST" duration-ms="1358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wrongPasswordIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.LoginTest@48bb62]" started-at="2026-12-31T09:20:49 IST" name="closeBrowser" finished-at="2026-12-31T09:20:49 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.queueless.automation.tests.LoginTest -->
+    </test> <!-- Registration and login -->
+    <test started-at="2026-12-31T09:20:49 IST" name="Customer queue" finished-at="2026-12-31T09:21:46 IST" duration-ms="56588">
+      <class name="com.queueless.automation.tests.QueueStatusTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:11 IST" name="startBrowser" finished-at="2026-12-31T09:21:12 IST" duration-ms="564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="joinQueueBehindAnotherCustomer()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:12 IST" name="joinQueueBehindAnotherCustomer" finished-at="2026-12-31T09:21:14 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="2701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- joinQueueBehindAnotherCustomer -->
+        <test-method signature="completedTokenMovesToHistory()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:14 IST" name="completedTokenMovesToHistory" description="After the admin completes the token it moves to history as Completed" finished-at="2026-12-31T09:21:24 IST" duration-ms="9352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completedTokenMovesToHistory -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:24 IST" name="closeBrowser" finished-at="2026-12-31T09:21:24 IST" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:24 IST" name="startBrowser" finished-at="2026-12-31T09:21:25 IST" duration-ms="623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="joinQueueBehindAnotherCustomer()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:25 IST" name="joinQueueBehindAnotherCustomer" finished-at="2026-12-31T09:21:27 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="2445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- joinQueueBehindAnotherCustomer -->
+        <test-method signature="customerIsToldWhenCalled()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:27 IST" name="customerIsToldWhenCalled" description="When called, the ticket says it is the customer&#039;s turn and cannot be cancelled" finished-at="2026-12-31T09:21:31 IST" duration-ms="4224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerIsToldWhenCalled -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:31 IST" name="closeBrowser" finished-at="2026-12-31T09:21:31 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:31 IST" name="startBrowser" finished-at="2026-12-31T09:21:32 IST" duration-ms="669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="joinQueueBehindAnotherCustomer()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:32 IST" name="joinQueueBehindAnotherCustomer" finished-at="2026-12-31T09:21:34 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="2129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- joinQueueBehindAnotherCustomer -->
+        <test-method signature="positionMovesUpWhenCustomerAheadCancels()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:34 IST" name="positionMovesUpWhenCustomerAheadCancels" description="Position moves from 2 to 1 when the customer ahead cancels" finished-at="2026-12-31T09:21:38 IST" duration-ms="4204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positionMovesUpWhenCustomerAheadCancels -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:38 IST" name="closeBrowser" finished-at="2026-12-31T09:21:39 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:39 IST" name="startBrowser" finished-at="2026-12-31T09:21:39 IST" duration-ms="604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="joinQueueBehindAnotherCustomer()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:39 IST" name="joinQueueBehindAnotherCustomer" finished-at="2026-12-31T09:21:41 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="2207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- joinQueueBehindAnotherCustomer -->
+        <test-method signature="positionMovesUpWhenCustomerAheadIsCalled()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:41 IST" name="positionMovesUpWhenCustomerAheadIsCalled" description="Position moves up when the admin calls the customer ahead" finished-at="2026-12-31T09:21:46 IST" duration-ms="4221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positionMovesUpWhenCustomerAheadIsCalled -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.QueueStatusTest@55cb6996]" started-at="2026-12-31T09:21:46 IST" name="closeBrowser" finished-at="2026-12-31T09:21:46 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.queueless.automation.tests.QueueStatusTest -->
+      <class name="com.queueless.automation.tests.TokenGenerationTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:49 IST" name="startBrowser" finished-at="2026-12-31T09:20:50 IST" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="emptyQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:50 IST" name="emptyQueuesAndLogIn" finished-at="2026-12-31T09:20:52 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyQueuesAndLogIn -->
+        <test-method signature="cancelTokenMovesItToHistory()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:52 IST" name="cancelTokenMovesItToHistory" description="Cancelling moves the token to history and allows a new one" finished-at="2026-12-31T09:20:54 IST" duration-ms="1896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelTokenMovesItToHistory -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:54 IST" name="closeBrowser" finished-at="2026-12-31T09:20:54 IST" duration-ms="155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:54 IST" name="startBrowser" finished-at="2026-12-31T09:20:54 IST" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="emptyQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:54 IST" name="emptyQueuesAndLogIn" finished-at="2026-12-31T09:20:56 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyQueuesAndLogIn -->
+        <test-method signature="dismissingTheCancelDialogKeepsTheToken()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:56 IST" name="dismissingTheCancelDialogKeepsTheToken" description="Choosing &#039;Keep it&#039; in the dialog leaves the token active" finished-at="2026-12-31T09:20:57 IST" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dismissingTheCancelDialogKeepsTheToken -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:57 IST" name="closeBrowser" finished-at="2026-12-31T09:20:57 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:57 IST" name="startBrowser" finished-at="2026-12-31T09:20:57 IST" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="emptyQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:57 IST" name="emptyQueuesAndLogIn" finished-at="2026-12-31T09:20:59 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyQueuesAndLogIn -->
+        <test-method signature="duplicateTokenIsPrevented()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:59 IST" name="duplicateTokenIsPrevented" description="A customer cannot take a second token for the same service" finished-at="2026-12-31T09:20:59 IST" duration-ms="691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- duplicateTokenIsPrevented -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:20:59 IST" name="closeBrowser" finished-at="2026-12-31T09:21:00 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:00 IST" name="startBrowser" finished-at="2026-12-31T09:21:00 IST" duration-ms="530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="emptyQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:00 IST" name="emptyQueuesAndLogIn" finished-at="2026-12-31T09:21:02 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyQueuesAndLogIn -->
+        <test-method signature="firstTokenIsPositionOne()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:02 IST" name="firstTokenIsPositionOne" description="First customer in an empty queue gets position 1 and no wait" finished-at="2026-12-31T09:21:02 IST" duration-ms="690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstTokenIsPositionOne -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:02 IST" name="closeBrowser" finished-at="2026-12-31T09:21:03 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:03 IST" name="startBrowser" finished-at="2026-12-31T09:21:03 IST" duration-ms="539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="emptyQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:03 IST" name="emptyQueuesAndLogIn" finished-at="2026-12-31T09:21:05 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyQueuesAndLogIn -->
+        <test-method signature="positionAndWaitCountCustomersAhead()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:05 IST" name="positionAndWaitCountCustomersAhead" description="With two customers ahead: position 3 and wait = 2 x 5 minutes" finished-at="2026-12-31T09:21:07 IST" duration-ms="2066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- positionAndWaitCountCustomersAhead -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:07 IST" name="closeBrowser" finished-at="2026-12-31T09:21:07 IST" duration-ms="343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:07 IST" name="startBrowser" finished-at="2026-12-31T09:21:08 IST" duration-ms="951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="emptyQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:08 IST" name="emptyQueuesAndLogIn" finished-at="2026-12-31T09:21:10 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyQueuesAndLogIn -->
+        <test-method signature="tokensForTwoServices()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:10 IST" name="tokensForTwoServices" description="A customer can hold one token in each of two services" finished-at="2026-12-31T09:21:11 IST" duration-ms="1247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tokensForTwoServices -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.TokenGenerationTest@710636b0]" started-at="2026-12-31T09:21:11 IST" name="closeBrowser" finished-at="2026-12-31T09:21:11 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.queueless.automation.tests.TokenGenerationTest -->
+    </test> <!-- Customer queue -->
+    <test started-at="2026-12-31T09:21:46 IST" name="Admin operations" finished-at="2026-12-31T09:22:13 IST" duration-ms="26797">
+      <class name="com.queueless.automation.tests.AdminOperationsTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:46 IST" name="startBrowser" finished-at="2026-12-31T09:21:46 IST" duration-ms="565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:46 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:21:48 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="activeTokensAreListed()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:48 IST" name="activeTokensAreListed" description="The active list shows waiting customers with only the Cancel action" finished-at="2026-12-31T09:21:48 IST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- activeTokensAreListed -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:48 IST" name="closeBrowser" finished-at="2026-12-31T09:21:49 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:49 IST" name="startBrowser" finished-at="2026-12-31T09:21:49 IST" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:49 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:21:51 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="callNextCallsTheFirstInLine()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:51 IST" name="callNextCallsTheFirstInLine" description="Call next calls the customer who has waited longest" finished-at="2026-12-31T09:21:52 IST" duration-ms="691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- callNextCallsTheFirstInLine -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:52 IST" name="closeBrowser" finished-at="2026-12-31T09:21:52 IST" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:52 IST" name="startBrowser" finished-at="2026-12-31T09:21:52 IST" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:52 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:21:54 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="callNextIsDisabledForAnEmptyQueue()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:54 IST" name="callNextIsDisabledForAnEmptyQueue" description="Call next is disabled when nobody is waiting" finished-at="2026-12-31T09:21:55 IST" duration-ms="649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- callNextIsDisabledForAnEmptyQueue -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:55 IST" name="closeBrowser" finished-at="2026-12-31T09:21:55 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:55 IST" name="startBrowser" finished-at="2026-12-31T09:21:55 IST" duration-ms="496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:55 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:21:57 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="cancelWaitingToken()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:57 IST" name="cancelWaitingToken" description="The admin can cancel a waiting token after confirming" finished-at="2026-12-31T09:21:58 IST" duration-ms="716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelWaitingToken -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:58 IST" name="closeBrowser" finished-at="2026-12-31T09:21:58 IST" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:58 IST" name="startBrowser" finished-at="2026-12-31T09:21:59 IST" duration-ms="496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:21:59 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:22:00 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="completeCalledToken()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:00 IST" name="completeCalledToken" description="Completing a called token removes it from the active list and counts it" finished-at="2026-12-31T09:22:02 IST" duration-ms="1240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeCalledToken -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:02 IST" name="closeBrowser" finished-at="2026-12-31T09:22:02 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:02 IST" name="startBrowser" finished-at="2026-12-31T09:22:02 IST" duration-ms="491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:02 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:22:04 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="dismissingNoShowKeepsTheToken()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:04 IST" name="dismissingNoShowKeepsTheToken" description="Dismissing the no-show dialog changes nothing" finished-at="2026-12-31T09:22:05 IST" duration-ms="773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dismissingNoShowKeepsTheToken -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:05 IST" name="closeBrowser" finished-at="2026-12-31T09:22:05 IST" duration-ms="123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:05 IST" name="startBrowser" finished-at="2026-12-31T09:22:05 IST" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:05 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:22:07 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="filtersNarrowTheList()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:07 IST" name="filtersNarrowTheList" description="The service and status filters narrow the list" finished-at="2026-12-31T09:22:08 IST" duration-ms="1344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filtersNarrowTheList -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:08 IST" name="closeBrowser" finished-at="2026-12-31T09:22:09 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:09 IST" name="startBrowser" finished-at="2026-12-31T09:22:09 IST" duration-ms="548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method is-config="true" signature="fillQueuesAndLogIn()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:09 IST" name="fillQueuesAndLogIn" finished-at="2026-12-31T09:22:11 IST" depends-on-methods="com.queueless.automation.core.BaseTest.startBrowser" duration-ms="1874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillQueuesAndLogIn -->
+        <test-method signature="markNoShow()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:11 IST" name="markNoShow" description="No-show asks for confirmation, then removes the token and counts it" finished-at="2026-12-31T09:22:12 IST" duration-ms="1354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- markNoShow -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.queueless.automation.tests.AdminOperationsTest@5fb759d6]" started-at="2026-12-31T09:22:12 IST" name="closeBrowser" finished-at="2026-12-31T09:22:13 IST" duration-ms="192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.queueless.automation.tests.AdminOperationsTest -->
+    </test> <!-- Admin operations -->
+  </suite> <!-- QUEUELESS regression -->
+</testng-results>
